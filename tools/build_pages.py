@@ -132,7 +132,7 @@ MARK = ('<svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path fill="
 def page(*, url, title, description, body, og_type="website", ld=None, extra_head=""):
     dock, menu, footer = chrome()
     esc = html.escape
-    full = f"{title} — Sentinel"
+    full = f"{title} — Sentinel LAI"
     ld_block = ""
     if ld:
         ld_block = '<script type="application/ld+json">\n' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + "\n</script>\n"
